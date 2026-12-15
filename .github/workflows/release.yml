@@ -142,7 +142,7 @@ jobs:
             force: false
 
       - name: Create PR
-        uses: devops-infra/action-pull-request@a650fadebe990f25fa1e09369bf95d4a9b45ea2b # v0.6.1
+        uses: devops-infra/action-pull-request@ab8ee19ab00ab23cb737a2430ea03be72b3516da # v1.4.1
         with:
             github_token: "${{ secrets.GITHUB_TOKEN }}"
             title: ${{ github.event.commits[0].message }}
